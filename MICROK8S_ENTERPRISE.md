@@ -17,7 +17,7 @@ This fork coordinates a **100% clean-room EPL-2.0** deployment of Eclipse Che ta
 | https://github.com/elazzi/che-microk8s-extensions | Clean-room EPL-2.0 Go suite (`11` `cmd/*` binaries incl. `che-nfs-ext4-csi`, `28` `pkg/*` packages, `>= 85%` coverage gate, `0` OSV CVEs), Helm chart (`2.0.2`), Kustomize bundle, modular workspace Dockerfiles, Grafana/Prometheus monitoring pack, and Terraform AWS Private VPN lab (`v2.0.2`) |
 | https://github.com/elazzi/che-dashboard | Entra ID group template catalog API, `CHE_AI_COPILOT_ENTERPRISE_ONLY` guard, multi-window VS Code (`?windowId=_blank`), JetBrains Gateway IntelliJ actions, `v2.0.2` Quotas/Insights/Port-Share/Health+Logs/Ops components, and `node:24.24.0-alpine3.25` CVE-patched dependencies |
 | https://github.com/elazzi/che-operator | MicroK8s Enterprise `CheCluster` sample profiles (`powerstore-ext4` & `che-nfs-ext4` with `persistUserHome: false` and `2Gi` workspace floor) on `go 1.26.12` (`0` active `go.mod`/`stdlib` CVEs) |
-| https://github.com/elazzi/devworkspace-operator | Clean upstream DevWorkspace engine (zero forks/patches required) |
+| https://github.com/elazzi/devworkspace-operator | DevWorkspace engine with cherry-picked upstream multi-tenant DWOC operator-namespace restriction (`devfile/devworkspace-operator#1753`) and `imagePullPolicy` reconcile fix (`#1728`) |
 | https://github.com/elazzi/che | Umbrella documentation & stack entrypoint (this repository) |
 
 ## Quickstart Options (`elazzi/che-microk8s-extensions`)
